@@ -18,3 +18,5 @@ clean:
 	@rm iso/isolinux/ldlinux.c32
 	@echo " CLEAN  iso/isolinux/isolinux.bin"
 	@rm iso/isolinux/isolinux.bin
+	@echo " CLEAN  iso/boot.bin"
+	@rm iso/boot.bin
